@@ -1,0 +1,25 @@
+# Staging directory for GitHub Releases binaries (do not commit to Git history)
+_release_assets/
+
+# OS & editor junk
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+.vscode/
+
+# Large local art / media / tool binaries
+*.psd
+*.psb
+*.mp4
+*.mov
+*.mkv
+*.zip
+*.exe
+
+# Temp / cache directories
+__pycache__/
+*.pyc
+node_modules/
+dist/
+.tmp/
