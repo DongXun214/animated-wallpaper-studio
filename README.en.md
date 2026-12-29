@@ -68,10 +68,10 @@ The skill defines a structured **5-stage production pipeline** (see [`SKILL.md`]
 
 1. **Asset Intake & Routing**: Detects single-image AI splitting, pure hand-drawn layers, or hybrid inputs. Original artwork and PSDs remain **strictly read-only**.
 2. **Z-Order Layer Plan & Interaction Spec**: Confirms the layer hierarchy and custom interactions (costume toggles, click easter eggs, music players, manual expressions) before generating assets.
-3. **Inspection, Sub-Pixel Alignment & HD Blending**: Checks for artifacts, edge halos, and canvas-edge clipping; blends high-res original artwork with separated parts where beneficial.
+3. **Inspection, Sub-Pixel Alignment & HD Original Masking**: Checks for artifacts, edge halos, and canvas-edge clipping; **supports using AI-split parts purely as masks and occluded-area infills while sampling crisp 4K–6K human-painted original pixels inside the silhouette**.
 4. **2.5D Animation & Shader Engineering**:
-   - Recommended stacks: **TypeScript + PixiJS 8** or **Native WebGL2 + custom subdivided meshes / GLSL shaders**.
-   - Key details: shared breath/wind displacement fields, skeletal joint skinning, 3-state 60fps natural blinking (open / half-closed / closed with zero ghosting), anti-skating depth parallax + contact shadows, and exact integer-harmonic seamless loops.
+   - Recommended stacks: **TypeScript + PixiJS 8** or **Zero-Dependency Native WebGL2 + custom subdivided meshes / GLSL shaders**.
+   - Key details: shared breath/wind displacement fields, bone-axis joint skinning, 60fps discrete 3-state natural blinking (open / half-closed / closed with top-band alpha clearance for zero ghosting), per-costume chin/collar head masks for dual outfits, hair-safe ear separation, anti-skating depth parallax + contact shadows, and exact integer-harmonic seamless loops.
 5. **Packaging & Headless Browser Verification**: Uses local headless Chrome/Edge to capture 1:1 seam inspection grids at 140%–150% extreme motion amplitudes, verifies zero network requests and 0-pixel loop seams, and packages final deliverables.
 
 ---
