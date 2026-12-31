@@ -12,7 +12,7 @@ A reusable **Agent Skill** that guides AI Agents to turn a static illustration (
 - **Wallpaper Engine Project Package** (`*_WallpaperEngine.zip`, with live property bindings)
 - **Seamless Loop Demo Video** (`1080p / 4K` 60fps MP4 with exact loop-seam alignment)
 
-[![Watch the 90s Open-Source Promo Video (1080p 60fps with Original OST)](./assets/promo_video_cover.jpg)](https://github.com/DongXun214/animated-wallpaper-studio/releases/download/v1.1.0/Animated_Wallpaper_Studio_Promo_1080p60.mp4)
+[![Watch the 90s Open-Source Promo Video (1080p 60fps with Original OST)](./assets/promo_video_cover.jpg)](https://github.com/user-attachments/assets/b96a4b01-437d-4fa9-9e52-a417827be128)
 
 > Click the thumbnail above to watch/download the **90-second 1080p 60fps promo video** (with original VST3 soundtrack), or grab the offline single-file HTML & Wallpaper Engine package from [Releases](https://github.com/DongXun214/animated-wallpaper-studio/releases).
 
