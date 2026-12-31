@@ -12,7 +12,7 @@
 - **Wallpaper Engine 网页工程包**（`*_WallpaperEngine.zip`，含中文属性热更新）
 - **无缝循环演示视频**（`1080p / 4K` 60fps MP4，首尾帧严格衔接）
 
-[![观看 90 秒开源宣传片（1080p 60fps 含原创配乐）](./assets/promo_video_cover.jpg)](https://github.com/DongXun214/animated-wallpaper-studio/releases/download/v1.1.0/Animated_Wallpaper_Studio_Promo_1080p60.mp4)
+[[![观看 90 秒开源宣传片（1080p 60fps 含原创配乐）](./assets/promo_video_cover.jpg)](https://github.com/DongXun214/animated-wallpaper-studio/releases/download/v1.1.0/Animated_Wallpaper_Studio_Promo_1080p60.mp4)](https://github.com/user-attachments/assets/b96a4b01-437d-4fa9-9e52-a417827be128)
 
 > 点击封面图观看/下载 **90 秒完整开源宣传片**（`1080p 60fps` + 本机 VST3 原创扩展配乐《雪落松间》），也可在 [Releases](https://github.com/DongXun214/animated-wallpaper-studio/releases) 下载单文件离线壁纸与 Wallpaper Engine 工程包。
 
