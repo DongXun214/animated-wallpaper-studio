@@ -1,5 +1,7 @@
-# Staging directory for GitHub Releases binaries (do not commit to Git history)
+# Staging directories for GitHub Releases & README drag-and-drop binaries (do not commit to Git history)
 _release_assets/
+_release_assets_v1.1/
+_readme_video_drag/
 
 # OS & editor junk
 .DS_Store

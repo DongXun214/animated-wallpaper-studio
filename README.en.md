@@ -12,9 +12,9 @@ A reusable **Agent Skill** that guides AI Agents to turn a static illustration (
 - **Wallpaper Engine Project Package** (`*_WallpaperEngine.zip`, with live property bindings)
 - **Seamless Loop Demo Video** (`1080p / 4K` 60fps MP4 with exact loop-seam alignment)
 
-![Snow Leopard Window Showcase with Meteor Shower Easter Egg & Phone Music Player](./assets/showcase_hero.jpg)
+[![Watch the 90s Open-Source Promo Video (1080p 60fps with Original OST)](./assets/promo_video_cover.jpg)](https://github.com/DongXun214/animated-wallpaper-studio/releases/download/v1.1.0/Animated_Wallpaper_Studio_Promo_1080p60.mp4)
 
-> **Promo Video**: Coming soon—will be added here and attached to [Releases](https://github.com/DongXun214/animated-wallpaper-studio/releases) once rendered.
+> Click the thumbnail above to watch/download the **90-second 1080p 60fps promo video** (with original VST3 soundtrack), or grab the offline single-file HTML & Wallpaper Engine package from [Releases](https://github.com/DongXun214/animated-wallpaper-studio/releases).
 
 ---
 
@@ -112,7 +112,7 @@ A complete showcase generated end-to-end from a single static illustration (Nati
 - **Performance & Size**: Chrome 59.99 FPS / Edge 59.97 FPS; **5.57 MB** offline single-file HTML, **4.27 MB** Wallpaper Engine package, **0-pixel** loop seam diff over 24s.
 - **Interactive Features**: Anti-skating 2.5D mouse parallax with sofa contact shadow, click-sky meteor shower easter egg (strictly occluded behind window frame & character), clickable ear twitch & raised-knee tap, perspective phone audio spectrum player with original looping ambient track, and hidden offline control panel (`H` key).
 
-> **Try the Demo**: Because the demo includes an alternate toggleable outfit, it is not hosted directly on public GitHub Pages. Download `冬寻_雪夜窗边_双击播放.html` (double-click locally) or `冬寻_雪夜窗边_WallpaperEngine.zip` from the [**Releases page**](https://github.com/DongXun214/animated-wallpaper-studio/releases).
+> **Try the Demo**: Because the demo includes an alternate toggleable outfit, it is not hosted directly on public GitHub Pages. Download `DongXun_SnowyWindow_Offline_HTML.html` (double-click locally) or `DongXun_SnowyWindow_WallpaperEngine.zip` from the [**Releases page (v1.1.0)**](https://github.com/DongXun214/animated-wallpaper-studio/releases).
 
 <details>
 <summary>Expand UI & 1:1 Engineering Inspection Previews</summary>

@@ -12,9 +12,9 @@
 - **Wallpaper Engine 网页工程包**（`*_WallpaperEngine.zip`，含中文属性热更新）
 - **无缝循环演示视频**（`1080p / 4K` 60fps MP4，首尾帧严格衔接）
 
-![《冬寻 · 雪夜窗边》实机效果（含点击夜空流星雨彩蛋与前景手机音乐播放器）](./assets/showcase_hero.jpg)
+[![观看 90 秒开源宣传片（1080p 60fps 含原创配乐）](./assets/promo_video_cover.jpg)](https://github.com/DongXun214/animated-wallpaper-studio/releases/download/v1.1.0/Animated_Wallpaper_Studio_Promo_1080p60.mp4)
 
-> **演示宣传视频**：制作中，完成后将同步挂入本页与 [Releases](https://github.com/DongXun214/animated-wallpaper-studio/releases)。
+> 点击封面图观看/下载 **90 秒完整开源宣传片**（`1080p 60fps` + 本机 VST3 原创扩展配乐《雪落松间》），也可在 [Releases](https://github.com/DongXun214/animated-wallpaper-studio/releases) 下载单文件离线壁纸与 Wallpaper Engine 工程包。
 
 ---
 
@@ -112,7 +112,7 @@ npx skills add DongXun214/animated-wallpaper-studio
 - **性能与体积**：Chrome 59.99 FPS / Edge 59.97 FPS；单文件离线 HTML 仅 **5.57 MB**，Wallpaper Engine 工程包 **4.27 MB**，24 秒无缝循环首尾 **0 像素差**。
 - **实时交互与彩蛋**：鼠标 2.5D 防滑冰视差与沙发接触阴影、点击窗外夜空触发流星雨（严格被窗框与角色遮挡）、点击双耳/翘起膝盖互动、内置透视手机播放器与原创无缝循环配乐《雪落松间》、内置离线控制面板（按 `H` 呼出，支持换装切换、固定表情与参数微调）。
 
-> **如何试玩示例**：由于示例内含隐藏切换形态，本仓库不直接部署公网在线网页。你可以前往 [**Releases 页面**](https://github.com/DongXun214/animated-wallpaper-studio/releases) 下载 `冬寻_雪夜窗边_双击播放.html`（本机浏览器双击即播）或 `冬寻_雪夜窗边_WallpaperEngine.zip` 导入体验。
+> **如何试玩示例**：由于示例内含隐藏切换形态，本仓库不直接部署公网在线网页。你可以前往 [**Releases 页面（v1.1.0）**](https://github.com/DongXun214/animated-wallpaper-studio/releases) 下载 `DongXun_SnowyWindow_Offline_HTML.html`（本机浏览器双击即播）或 `DongXun_SnowyWindow_WallpaperEngine.zip` 导入体验。
 
 <details>
 <summary>点击展开更多实机界面与 1:1 工程细节验收图</summary>
